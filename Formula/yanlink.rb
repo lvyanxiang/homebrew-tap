@@ -1,33 +1,33 @@
 class Yanlink < Formula
   desc "Simple tunnel CLI for exposing local services"
   homepage "https://yanlink.lvyanxiang.com"
-  version "0.1.0"
+  version "0.1.1"
 
   bottle do
-    root_url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "c2d3bb291034e8074d1a89c873d6f46e78b0dc70e2e8449debe05c57017a2b4d"
-    sha256 cellar: :any_skip_relocation, sequoia:       "2bee0c7c0e98378a157fe28935d7243ed128a1837d77364e019bb26152c876d1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "6299d1f9264e32337ac42589c38cba5eb5b9ac41a1efe29ae4ada79fab8e04cc"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "9802f38639189552dcf1a3c3c49ca04a7db4568339876674ac43b440c52ac983"
+    root_url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "723175136c3598def6eed239c3fc267b7570dfec6ed7e6da3348f48330339d55"
+    sha256 cellar: :any_skip_relocation, sequoia:       "90af493197335acf3932d613a56f3ff9d7cff44e9569bd4a180236f677c4347d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "966638d5ad5691481112cabdac3c2b4eb3cc0880144bb345bc7353bdf709319b"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f4fdffcba538b47e1484e035ee15f03694c657e920c33f31058b354b45c8185f"
   end
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.0/yanlink_0.1.0_darwin_arm64.tar.gz"
-      sha256 "53cb9bd811cdf6222a223388527b868e6127856cf6bb95691f34a2c5b8e7dad2"
+      url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.1/yanlink_0.1.1_darwin_arm64.tar.gz"
+      sha256 "a39c8e15044f1e16f09d369988bddb6ed631ebc17f24f0e3b4ff29254d843ac3"
     else
-      url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.0/yanlink_0.1.0_darwin_amd64.tar.gz"
-      sha256 "5da668472a6c57648375f8a330c090e0b64fad7a1e6a68fb3022c324b86b68ff"
+      url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.1/yanlink_0.1.1_darwin_amd64.tar.gz"
+      sha256 "3d22dfec55aeef6bb8b351f08f3aec9fc8539493f665a81075c7040ae0cdb12c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.0/yanlink_0.1.0_linux_arm64.tar.gz"
-      sha256 "4ffb36f6062f802dba1a02c8cb55acf5c5773a27d3592485b15e5c30a9b24410"
+      url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.1/yanlink_0.1.1_linux_arm64.tar.gz"
+      sha256 "208ed43c3dd5a34c6af204dc579bc7110906e4dbc8b3761fd8006fbaf1f3c84d"
     else
-      url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.0/yanlink_0.1.0_linux_amd64.tar.gz"
-      sha256 "f3cf5924c135c51baf4f7e9ccb6a83fee198b43e3c23ba422e7f7fd402a5f892"
+      url "https://github.com/lvyanxiang/yanlink-releases/releases/download/v0.1.1/yanlink_0.1.1_linux_amd64.tar.gz"
+      sha256 "d6f50572001e31df6eaae4b7b011ec10f1ce976c2fd8dde3d3532e94153ae470"
     end
   end
 
