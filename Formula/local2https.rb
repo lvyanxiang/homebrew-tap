@@ -1,33 +1,33 @@
 class Local2https < Formula
   desc "Simple tunnel CLI for exposing local services"
   homepage "https://local2https.lvyanxiang.com"
-  version "0.2.0"
+  version "0.2.1"
 
   bottle do
-    root_url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "833d6b71584a0e5668ee65fc54dd96f15f4a8e85bd2b1e6d32e30acdd19edc1c"
-    sha256 cellar: :any_skip_relocation, sequoia:       "1c4af96993d4ae87dbe65ba5a39ee0b31aac5cd5d8cab66336bb6e5b2d06bb44"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "63a2876c5ed4aa3a85c3eff1ce03b0bc24191e6074ce78907624415252e0f653"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "2d3bb8e818a3f53a94e60e701ea16eddd48ece31aa5cc4e43838a8069aff9dc7"
+    root_url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3aa35c11f6dd60f8d81625c2207c1fb894246de9a8048bb2f8b36b7d16d5497a"
+    sha256 cellar: :any_skip_relocation, sequoia:       "1dea50125ea73ef341e3c2f5fb6f0f757b04cb01ce9707e35fb8e7ebd80f1d93"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "4f1972f8d2aa7cdfdf6b18005f85cadde8ef9c49f0eb2497ced54361ea274b66"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "4596b9e34d30acddbf4c17da31c5365705d3165c752894a70c6396b6e42bc7b6"
   end
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.0/local2https_0.2.0_darwin_arm64.tar.gz"
-      sha256 "a0cae905e3cd2aba24b8dbb53a92bd74e9cd5f2311956ed58772e8d350fba058"
+      url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.1/local2https_0.2.1_darwin_arm64.tar.gz"
+      sha256 "36e8264b067d503ed5b3c3533bd285de7a1b9ed87286776384b12b0d7fceb4ab"
     else
-      url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.0/local2https_0.2.0_darwin_amd64.tar.gz"
-      sha256 "252ee7a516b4f09b993fe83ee28ba7c986434e47c5bcd9f5fc02a72c30e644e1"
+      url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.1/local2https_0.2.1_darwin_amd64.tar.gz"
+      sha256 "9f0c6f229d7ff725b5ff9ccff605bafc427ac96e8b2e97ba8f2ce84523291f8a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.0/local2https_0.2.0_linux_arm64.tar.gz"
-      sha256 "a3caef0623efafbd9ad03774a1dafcacb34bc6ecfaf7e129e8c361fc21862bc3"
+      url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.1/local2https_0.2.1_linux_arm64.tar.gz"
+      sha256 "74d8d96c2486559d92a1316ef876f0757c33bf3f83f6f038436c258b9b4e6267"
     else
-      url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.0/local2https_0.2.0_linux_amd64.tar.gz"
-      sha256 "c86bed803b61ff3d3a31331412424ff59cc52f8cea8dd769a38364fbe3beeca2"
+      url "https://github.com/lvyanxiang/tunnel-releases/releases/download/v0.2.1/local2https_0.2.1_linux_amd64.tar.gz"
+      sha256 "0fc5ab159280d7809bc66113d0e5c720127a0c2862eae9506bc31ddc6c72e741"
     end
   end
 
